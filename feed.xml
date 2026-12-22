@@ -6,7 +6,14 @@
     <atom:link href="https://theconditionsreport.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>The best of skiing, snowboarding and the mountains, twice a week. Real stories from real creators, credited and linked.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <item>
+      <title>TCR | December 22, 2026 — Big Sky Goes 5,000 Acres Wide, Pro Skiers Confess Their Backcountry Mistakes, and MSP Takes Bobby Brown Heli Skiing in BC</title>
+      <link>https://theconditionsreport.github.io/2026/12/22/</link>
+      <guid isPermaLink="true">https://theconditionsreport.github.io/2026/12/22/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0000</pubDate>
+      <description>Big Sky has more terrain open than anywhere in North America. St. Anton sits on 73 inches.</description>
+    </item>
     <item>
       <title>TCR | December 18, 2026 — Snow League Finale Heads to LAAX, Nick McNutt Outruns an Avalanche, and the Alps Load Up for Sunday</title>
       <link>https://theconditionsreport.github.io/2026/12/18/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://theconditionsreport.github.io/2026/09/18/</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 -0000</pubDate>
       <description>One day out from Jackson Hole. The Snow League goes live in NZ. South America keeps stacking.</description>
-    </item>
-    <item>
-      <title>TCR | September 15, 2026 — TGR Premiere in Five Days, X Games Unveils a Winter League, and Valle Nevado Still Holds 546cm</title>
-      <link>https://theconditionsreport.github.io/2026/09/15/</link>
-      <guid isPermaLink="true">https://theconditionsreport.github.io/2026/09/15/</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 -0000</pubDate>
-      <description>Teal Harle says it should be no problem. Five days until we find out.</description>
     </item>
   </channel>
 </rss>
