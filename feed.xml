@@ -6,7 +6,14 @@
     <atom:link href="https://theconditionsreport.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>The best of skiing, snowboarding and the mountains, twice a week. Real stories from real creators, credited and linked.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 -0000</lastBuildDate>
+    <item>
+      <title>TCR | December 25, 2026 — Merry Christmas From 73 Inches of Austrian Base, Bomb Cyclones Load the Pacific, and Candide Thovex Was Already Doing That in 2001</title>
+      <link>https://theconditionsreport.github.io/2026/12/25/</link>
+      <guid isPermaLink="true">https://theconditionsreport.github.io/2026/12/25/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0000</pubDate>
+      <description>St. Anton is stacked, the Northeast is drowning, and skiing's best meme page gets profiled.</description>
+    </item>
     <item>
       <title>TCR | December 22, 2026 — Big Sky Goes 5,000 Acres Wide, Pro Skiers Confess Their Backcountry Mistakes, and MSP Takes Bobby Brown Heli Skiing in BC</title>
       <link>https://theconditionsreport.github.io/2026/12/22/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://theconditionsreport.github.io/2026/09/22/</guid>
       <pubDate>Tue, 22 Sep 2026 00:00:00 -0000</pubDate>
       <description>Actually, It Is Rocket Science is on tour. Portillo won't stop. A kid held on.</description>
-    </item>
-    <item>
-      <title>TCR | September 18, 2026 — TGR Premieres Tomorrow, Snow League Drops in Cardrona, and 50cm Headed for the Andes</title>
-      <link>https://theconditionsreport.github.io/2026/09/18/</link>
-      <guid isPermaLink="true">https://theconditionsreport.github.io/2026/09/18/</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 -0000</pubDate>
-      <description>One day out from Jackson Hole. The Snow League goes live in NZ. South America keeps stacking.</description>
     </item>
   </channel>
 </rss>
